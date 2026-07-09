@@ -1,0 +1,7 @@
+/**
+ * Elementor Animation Library
+ *
+ * Animation rules are generated inline from the active registry entries only.
+ * Keeping this file intentionally small prevents inactive animation classes from
+ * affecting the frontend.
+ */
